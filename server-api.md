@@ -2,11 +2,7 @@
 ## Hybrid Server API
 
 ## API约定
-- 测试环境基础地址：`http://hybrid.test.pdt5.medlinker.com`
-- QA环境基础地址：`http://hybrid.qa.medlinker.com`
-- 生产环境基础地址：`http://hybrid.medlinker.com`
 - URL中{xx}表示为xx的变量，需要根据输入参数文档动态替换
-- [分页参数](http://gitlab.dev.okapp.cc/medlinker/med3-app/wikis/page3)
 - 所有时间均以时间戳的形式传递
 - 响应数据格式：JSON
 
@@ -117,3 +113,4 @@
     | 字段 | 类型 | 描述 |
     | --- | --- | --- |
     | 无 | 无 | 无 |
+
